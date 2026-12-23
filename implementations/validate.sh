@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-PREFIX="[topical-commits]"
+PREFIX="[topical-changes]"
 
 fail() {
   printf '%s %s\n' "$PREFIX" "$1" >&2
@@ -24,14 +24,14 @@ fi
 
 revision=${1:-@}
 if command -v jj >/dev/null 2>&1 && jj root >/dev/null 2>&1; then
-  commit=$(jj log --color=never --no-graph --revision="$revision" --template='commit_id ++ "\n"')
-  if [[ -z $commit || $commit == *$'\n'* ]]; then
-    fail "must select exactly one commit"
+  revision_id=$(jj log --color=never --no-graph --revision="$revision" --template='commit_id ++ "\n"')
+  if [[ -z $revision_id || $revision_id == *$'\n'* ]]; then
+    fail "must select exactly one revision"
   fi
-  message=$(jj log --color=never --no-graph --revision="$commit" --template='description')
+  message=$(jj log --color=never --no-graph --revision="$revision_id" --template='description')
 elif command -v git >/dev/null 2>&1 && git rev-parse --git-dir >/dev/null 2>&1; then
-  commit=$(git rev-parse --verify --end-of-options "${revision}^{commit}")
-  message=$(git show --no-patch --no-show-signature --format=%B "$commit" --)
+  revision_id=$(git rev-parse --verify --end-of-options "${revision}^{commit}")
+  message=$(git show --no-patch --no-show-signature --format=%B "$revision_id" --)
 else
   fail "run this script inside a jj or git repository"
 fi
@@ -55,7 +55,7 @@ header_pattern='^[^:[:space:]]+: .*[^[:space:]].*$'
   while IFS= read -r line; do
     line_number=$((line_number + 1))
     if [[ ${#line} -gt 72 ]]; then
-      fail "line $line_number of the commit message must be 72 characters or fewer"
+      fail "line $line_number of the change description must be 72 characters or fewer"
     fi
     if [[ $line =~ [^[:space:]] ]]; then
       has_description=true
@@ -67,4 +67,4 @@ header_pattern='^[^:[:space:]]+: .*[^[:space:]].*$'
   fi
 } <<<"$message"
 
-printf '%s the commit description passes the specification\n' "$PREFIX"
+printf '%s the change description passes the specification\n' "$PREFIX"

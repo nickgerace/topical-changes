@@ -1,6 +1,6 @@
-# Topical Commits
+# Topical Changes
 
-A [specification](SPECIFICATION.md) for describing commits for humans and agents.
+A [specification](SPECIFICATION.md) for describing changes for humans and agents.
 
 ## Example
 
@@ -14,8 +14,8 @@ base set of integration tests ported from the original design.
 
 ## Implementations
 
-In [`implementations/`](./implementations), there is a `bash` script for validating a given commit
-on macOS and Linux. It checks the current commit using `jj` when available and falls back to using
+In [`implementations/`](./implementations), there is a `bash` script for validating a given change
+on macOS and Linux. It checks the current change using `jj` when available and falls back to using
 `git`. The `git` fallback requires version `>=2.30`.
 
 ```bash
@@ -23,7 +23,7 @@ on macOS and Linux. It checks the current commit using `jj` when available and f
 ```
 
 It takes an optional positional argument for a revision. Without a provided revision, the current
-commit is selected.
+change is selected.
 
 ```bash
 ./implementations/validate.sh <revision>

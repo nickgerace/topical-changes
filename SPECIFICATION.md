@@ -1,6 +1,6 @@
-# Topical Commits Specification
+# Topical Changes Specification
 
-"Topical Commits" is a specification for describing commits for both agents and humans.
+"Topical Changes" is a specification for describing changes for both agents and humans.
 
 ## Format
 
