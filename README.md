@@ -1,0 +1,35 @@
+# Topical Commits
+
+A [specification](SPECIFICATION.md) for describing commits for humans and agents.
+
+## Example
+
+```text
+balgruuf: add base integration test suite
+
+The original balgruuf server was hand tested with the "proventus"
+harness. Now that it uses `cargo nextest` natively, we can introduce a
+base set of integration tests ported from the original design.
+```
+
+## Implementations
+
+In [`implementations/`](./implementations), there is a `bash` script for validating a given commit
+on macOS and Linux. It checks the current commit using `jj` when available and falls back to using
+`git`. The `git` fallback requires version `>=2.30`.
+
+```bash
+./implementations/validate.sh
+```
+
+It takes an optional positional argument for a revision. Without a provided revision, the current
+commit is selected.
+
+```bash
+./implementations/validate.sh <revision>
+```
+
+## Specification Version
+
+The specification is currently a work-in-progress and is unreleased. Releases will likely follow the
+[CalVer](https://calver.org/) format.
