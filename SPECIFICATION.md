@@ -45,6 +45,10 @@ encouraged to get the most out of it.
 - The description should explain the motivation for the change and any relevant considerations,
   especially if they are not obvious from the diff
 - Co-authoring should be avoided for both humans and agents
+- Descriptions should convey story and intention rather than simply regurgitating what the change
+  does or what can be easily inferred from the diff
+  - This is neither always possible nor easy
+- Avoid markdown tables to preserve horizontal space and maintain readability
 
 ## "Lite" version
 
