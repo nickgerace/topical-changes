@@ -12,10 +12,13 @@
 
 ## Specification
 
+The requirements must be met for a given change to meet the specification. The recommendations are
+encouraged to get the most out of it.
+
 ### Requirements
 
-- A description must begin with a header consisting of a single, non-empty subject, terminating with
-  a colon followed by a space and a non-empty title
+- A description must begin with a header consisting of a non-empty subject, terminating with a colon
+  followed by a space and a non-empty title
 - The subject must contain no whitespace or colons
 - The subject must be singular
 - The title must begin with a present-tense imperative verb, such as `add`, `delete`, `ensure`,
@@ -23,10 +26,10 @@
 - The entire header must be 50 characters or fewer, including the subject, colon, and separating
   space
 - Barring the header, each line of the description must be 72 characters or fewer
-- A description must include a non-empty description underneath the title, separated by a blank new
-  line
-- The subject(s) are dynamically created and not tracked in a fix location (allows for flexibility
-  for both humans and agents)
+- There must be a non-empty description underneath the header
+- There must be a blank, empty newline between the header and the description
+- The subject(s) are dynamically created and not tracked in a fix location
+  - This allows for flexibility over time and avoids keeping a subject backlog
 
 ### Recommendations
 
