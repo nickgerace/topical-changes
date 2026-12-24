@@ -36,3 +36,4 @@
   that domain
 - The description should explain the motivation for the change and any relevant considerations,
   especially if they are not obvious from the diff
+- Co-authoring should be avoided for both humans and agents
