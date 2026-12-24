@@ -20,7 +20,12 @@ encouraged to get the most out of it.
 - A description must begin with a header consisting of a non-empty subject, terminating with a colon
   followed by a space and a non-empty title
 - The subject must contain no whitespace or colons
-- The subject must be singular
+- The subject must be singular, even if multiple domains were affected (pick the most affected or
+  the primariy one)
+  - This plays nicely with stack-based development, which will be touched on in
+    [Recommendations](#recommendations)
+- The subject must be topic-based or domain-based, and not action-based, which means no `fix`,
+  `feat`, and `chore`
 - The title must begin with a present-tense imperative verb, such as `add`, `delete`, `ensure`,
   `enforce`, or `modify`
 - The entire header must be 50 characters or fewer, including the subject, colon, and separating

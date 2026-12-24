@@ -2,6 +2,14 @@
 
 A [specification](SPECIFICATION.md) for describing changes for humans and agents.
 
+
+It differs from other change specifications by using topics and domains rather than scopes and
+actions in the subject. For example, `feat: add balgruuf server` and `fix: crash loop in balgruuf`
+would become `balgruuf: add base contents` and `balgruuf: fix crash loop`. Part of the intention is
+to remove the ambiguity of whether or not your change is a feature or a bug. In turn, the human or
+agent can focus on the topic or domain, which is most helpful when working with stack-based
+development in monorepos, but can be generally useful.
+
 ## Example
 
 ```text
