@@ -35,6 +35,7 @@ encouraged to get the most out of it.
 - There must be a blank, empty newline between the header and the description
 - The subject(s) are dynamically created and not tracked in a fix location
   - This allows for flexibility over time and avoids keeping a subject backlog
+- Co-authoring must be avoided for both humans and agents
 
 ### Recommendations
 
@@ -44,16 +45,17 @@ encouraged to get the most out of it.
   that domain
 - The description should explain the motivation for the change and any relevant considerations,
   especially if they are not obvious from the diff
-- Co-authoring should be avoided for both humans and agents
 - Descriptions should convey story and intention rather than simply regurgitating what the change
   does or what can be easily inferred from the diff
   - This is neither always possible nor easy
 - Avoid markdown tables to preserve horizontal space and maintain readability
 
-## "Lite" version
+## Lite version
 
-The "lite" version of the specification makes the following modifications:
+The lite version of the specification makes the following modifications:
 
 - The entire header _should_ be 50 characters or fewer, including the subject, colon, and separating
   space
 - Barring the header, each line of the description _should_ be 72 characters or fewer
+- Co-authoring _should_ be avoided for both humans and agents
+- There _should_ be a non-empty description underneath the header
