@@ -30,6 +30,8 @@
 
 ### Recommendations
 
+- Changes should be independently landable, but can be dependent on descendants in a stack
+- Changes should be stack-based
 - The subject should identify the domain affected by the change, using terminology appropriate to
   that domain
 - The description should explain the motivation for the change and any relevant considerations,
