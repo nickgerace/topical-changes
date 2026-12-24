@@ -37,3 +37,11 @@
 - The description should explain the motivation for the change and any relevant considerations,
   especially if they are not obvious from the diff
 - Co-authoring should be avoided for both humans and agents
+
+## "Lite" version
+
+The "lite" version of the specification makes the following modifications:
+
+- The entire header _should_ be 50 characters or fewer, including the subject, colon, and separating
+  space
+- Barring the header, each line of the description _should_ be 72 characters or fewer
