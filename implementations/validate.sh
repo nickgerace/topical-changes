@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-PREFIX="[domain-changes]"
+PREFIX="[topical-changes]"
 
 fail() {
   printf '%s %s\n' "$PREFIX" "$1" >&2

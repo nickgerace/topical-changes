@@ -1,4 +1,4 @@
-# Domain Changes
+# Topical Changes
 
 A [specification](SPECIFICATION.md) for describing changes for humans and agents.
 

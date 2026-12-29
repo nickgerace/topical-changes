@@ -1,6 +1,6 @@
-# Domain Changes Specification
+# Topical Changes Specification
 
-"Domain Changes" is a specification for describing changes for both agents and humans.
+"Topical Changes" is a specification for describing changes for both agents and humans.
 
 ## Format
 
