@@ -2,7 +2,6 @@
 
 A [specification](SPECIFICATION.md) for describing changes for humans and agents.
 
-
 It differs from other change specifications by using topics and domains rather than scopes and
 actions in the subject. For example, `feat: add balgruuf server` and `fix: crash loop in balgruuf`
 would become `balgruuf: add base contents` and `balgruuf: fix crash loop`. Part of the intention is
