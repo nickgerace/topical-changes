@@ -4,3 +4,6 @@ fmt:
 
 check:
     shellcheck implementations/*.sh
+
+test:
+    npx --yes --package=@commitlint/cli@latest -- node --test implementations/commitlint.test.mjs
