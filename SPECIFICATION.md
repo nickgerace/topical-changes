@@ -13,13 +13,13 @@
 ```text
 <subject>: <title>
 
-<description>
+<body>
 ```
 
 ## C. Requirements
 
-1. A description must begin with a header consisting of a non-empty subject, terminating with a
-   colon followed by a space and a non-empty title.
+1. A change description must begin with a header consisting of a non-empty subject followed by a
+   colon, a space, and a non-empty title.
 2. The subject must contain no whitespace or colons.
 3. The subject must be singular, even if multiple domains were affected. Pick the most affected or
    the primary domain. This plays nicely with stack-based development, which will be touched on in
@@ -30,9 +30,9 @@
    `enforce`, or `modify`.
 6. The entire header must be 50 characters or fewer, including the subject, colon, and separating
    space.
-7. Barring the header, each line of the description must be 72 characters or fewer.
-8. There must be a non-empty description underneath the header.
-9. There must be a blank, empty newline between the header and the description.
+7. Each line of the body must be 72 characters or fewer.
+8. The header must be followed by a non-empty body.
+9. A blank line must separate the header from the body.
 10. The subject(s) are dynamically created and not tracked in a fix location. This allows for
     flexibility over time and avoids keeping a subject backlog.
 11. Co-authoring is disallowed for both humans and agents.
@@ -55,6 +55,6 @@ The lite version of the specification makes the following modifications:
 
 - **C.6** The entire header _should_ be 50 characters or fewer, including the subject, colon, and
   separating space.
-- **C.7** Barring the header, each line of the description _should_ be 72 characters or fewer.
-- **C.8** There _should_ be a non-empty description underneath the header.
+- **C.7** Each line of the body _should_ be 72 characters or fewer.
+- **C.8** The header _should_ be followed by a non-empty body.
 - **C.11** Co-authoring _should_ be avoided for both humans and agents.
