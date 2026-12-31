@@ -1,7 +1,7 @@
 # Topical Changes
 
 Follow the [specification](SPECIFICATION.md) when describing changes. On macOS and Linux, you can
-use `./implementations/bash-validation` to help in checking your work.
+use `./implementations/bash-change-checker/change-checker.sh` to check your work.
 
 ## `bash`
 

@@ -36,9 +36,9 @@ REPO=https://raw.githubusercontent.com/nickgerace/domain-changes
 # Download the commitlint implementation
 wget "$REPO/main/implementations/commitlint/commitlint.config.mjs"
 
-# Download and setup the bash validation implementation
-wget "$REPO/main/implementations/bash-validation/validate.sh"
-chmod +x validate.sh
+# Download and set up the bash change checker
+wget "$REPO/main/implementations/bash-change-checker/change-checker.sh"
+chmod +x change-checker.sh
 
 # Download the specification itself
 wget "$REPO/main/SPECIFICATION.md"
