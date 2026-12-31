@@ -2,6 +2,12 @@
 
 A [specification](SPECIFICATION.md) for describing changes for humans and agents.
 
+## Version
+
+`UNRELEASED`
+
+## Introduction
+
 The subject names the domain affected by the change. For example, `feat: add balgruuf server` and
 `fix: crash loop in balgruuf` would become `balgruuf: add base contents` and
 `balgruuf: fix crash loop`. This lets the human or agent focus on the affected domain without having
