@@ -6,4 +6,4 @@ check:
     shellcheck implementations/**/*.sh
 
 test:
-    npx --yes --package=@commitlint/cli@latest -- node --test implementations/commitlint/commitlint.test.mjs
+    npx -y -p @commitlint/cli node --test implementations/commitlint/commitlint.test.mjs
