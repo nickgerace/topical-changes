@@ -1,8 +1,8 @@
 # Topical Changes Specification
 
-"Topical Changes" is a specification for describing changes for both agents and humans. The
-[requirements](#c-requirements) must be met for a given change to meet the specification. The
-[recommendations](#d-recommendations) are encouraged to get the most out of it.
+Topical Changes defines how humans and agents describe changes. The [requirements](#c-requirements)
+are mandatory. The [recommendations](#d-recommendations) are optional, but can greatly enhance the
+experience when using the specification.
 
 ## A. Version
 
@@ -21,33 +21,29 @@
 1. A change description must begin with a header consisting of a non-empty subject followed by a
    colon, a space, and a non-empty title.
 2. The subject must contain no whitespace or colons.
-3. The subject must be singular, even if multiple domains were affected. Pick the most affected or
-   the primary domain. This plays nicely with stack-based development, which will be touched on in
-   the [recommendations](#d-recommendations) section.
+3. A change must have exactly one subject, even if it affects multiple domains. Choose the primary
+   or most affected domain.
 4. The subject must name a domain or topic. Action labels such as `fix`, `feat`, and `chore` are
    invalid.
-5. The title must begin with a present-tense imperative verb, such as `add`, `delete`, `ensure`,
+5. The title must begin with a verb in the imperative mood, such as `add`, `delete`, `ensure`,
    `enforce`, or `modify`.
 6. The entire header must be 50 characters or fewer, including the subject, colon, and separating
    space.
 7. Each line of the body must be 72 characters or fewer.
 8. The header must be followed by a non-empty body.
 9. A blank line must separate the header from the body.
-10. The subject(s) are dynamically created and not tracked in a fix location. This allows for
-    flexibility over time and avoids keeping a subject backlog.
-11. Co-authoring is disallowed for both humans and agents.
+10. Projects must not maintain a predefined list of subjects.
+11. Each change must have exactly one author, whether human or agent.
 
 ## D. Recommendations
 
 1. Changes should be independently landable, but can be dependent on descendants in a stack.
 2. Changes should be stack-based.
-3. The subject should identify the domain affected by the change, using terminology appropriate to
-   that domain.
-4. The description should explain the motivation for the change and any relevant considerations,
-   especially if they are not obvious from the diff.
-5. Descriptions should convey story and intention rather than simply regurgitating what the change
-   does or what can be easily inferred from the diff. This is neither always possible nor easy.
-6. Avoid markdown tables to preserve horizontal space and maintain readability.
+3. Use the terminology of the affected domain when choosing a subject.
+4. Explain why the change is needed and any trade-offs that may be unclear from the diff. Convey the
+   story and/or intention rather than what can be inferred.
+5. Avoid restating what the diff already shows.
+6. Avoid Markdown tables to keep lines short and maintain readability.
 
 ## E. Lite version
 
@@ -58,4 +54,4 @@ The lite version of the specification makes the following modifications:
 - **C.7** Each line of the body _should_ be 72 characters or fewer.
 - **C.8** The header _should_ be followed by a non-empty body.
 - **C.9** If and only if a body is present, a blank line must separate it from the header.
-- **C.11** Co-authoring _should_ be avoided for both humans and agents.
+- **C.11** Each change _should_ have exactly one author, whether human or agent.
