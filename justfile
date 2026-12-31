@@ -7,3 +7,19 @@ check:
 
 test:
     npx -y -p @commitlint/cli node --test implementations/commitlint/commitlint.test.mjs
+
+bump-version $NEW:
+    #!/usr/bin/env bash
+    set -euo pipefail
+    CALVER='[0-9]{4}\.[0-9]{1,2}\.[0-9]{1,2}'
+    if [[ ! $NEW =~ ^$CALVER$ ]]; then
+      echo "expected version in CalVer format" >&2
+      exit 1
+    fi
+    PATTERN="\`(UNRELEASED|$CALVER)\`"
+    SED_ARGS=(-i)
+    if ! sed --version >/dev/null 2>&1; then
+      SED_ARGS=(-i '')
+    fi
+    rg --hidden -g '!.git' -g '!.jj' -l0 "$PATTERN" . |
+      xargs -0 -r sed -E "${SED_ARGS[@]}" "s/$PATTERN/\`$NEW\`/g"
