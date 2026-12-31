@@ -18,15 +18,11 @@ HELP
 alphabetical=false
 reverse=false
 unlimited=false
-for option in "$@"; do
-  case "$option" in
-  -u | --unlimited) unlimited=true ;;
+parse_option() {
+  case "$1" in
   -a | --alphabetical) alphabetical=true ;;
   -r | --reverse) reverse=true ;;
-  -ar | -ra)
-    alphabetical=true
-    reverse=true
-    ;;
+  -u | --unlimited) unlimited=true ;;
   -h | --help)
     usage
     exit 0
@@ -35,6 +31,17 @@ for option in "$@"; do
     usage >&2
     exit 2
     ;;
+  esac
+}
+
+for option in "$@"; do
+  case "$option" in
+  -[!-]?*)
+    for ((i = 1; i < ${#option}; i++)); do
+      parse_option "-${option:i:1}"
+    done
+    ;;
+  *) parse_option "$option" ;;
   esac
 done
 
