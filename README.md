@@ -18,21 +18,23 @@ harness. Now that it uses `cargo nextest` natively, we can introduce a
 base set of integration tests ported from the original design.
 ```
 
-## Implementations
+## Usage
 
-In [`implementations/`](./implementations), there is a `bash` script for validating a given change
-on macOS and Linux. It checks the current change using `jj` when available and falls back to using
-`git`. The `git` fallback requires version `>=2.30`.
+You can download any of the [implementations](implementations/) or the
+[specification](SPECIFICATION.md) itself.
 
-```bash
-./implementations/validate.sh
-```
+```shell
+REPO=https://raw.githubusercontent.com/nickgerace/domain-changes
 
-It takes an optional positional argument for a revision. Without a provided revision, the current
-change is selected.
+# Download the commitlint implementation
+wget "$REPO/main/implementations/commitlint/commitlint.config.mjs"
 
-```bash
-./implementations/validate.sh <revision>
+# Download and setup the bash validation implementation
+wget "$REPO/main/implementations/bash-validation/validate.sh"
+chmod +x validate.sh
+
+# Download the specification itself
+wget "$REPO/main/SPECIFICATION.md"
 ```
 
 ## Specification Version
