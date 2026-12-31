@@ -1,3 +1,6 @@
+// Notice: tested with version `UNRELEASED`
+// https://github.com/nickgerace/topical-changes
+
 import assert from "node:assert/strict";
 import { spawnSync } from "node:child_process";
 import test from "node:test";

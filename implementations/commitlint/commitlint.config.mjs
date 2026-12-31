@@ -1,3 +1,6 @@
+// Notice: tested with version `UNRELEASED`
+// https://github.com/nickgerace/topical-changes
+
 const actionLabels = new Set(["fix", "feat", "chore"]);
 const headerPattern = /^([^:\s]+): [^\r\n]*\S[^\r\n]*$/u;
 const trailerPattern = /^[ \t]*(?:[a-z0-9-]+|breaking change)[ \t]*:/i;

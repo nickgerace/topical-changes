@@ -2,6 +2,10 @@
 
 "Topical Changes" is a specification for describing changes for both agents and humans.
 
+## Version
+
+`UNRELEASED`
+
 ## Format
 
 ```text

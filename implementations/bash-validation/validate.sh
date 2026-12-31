@@ -1,6 +1,9 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
+# Notice: tested with version `UNRELEASED`
+# https://github.com/nickgerace/topical-changes
+
 PREFIX="[topical-changes]"
 
 fail() {
