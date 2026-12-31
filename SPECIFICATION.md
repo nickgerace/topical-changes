@@ -54,4 +54,5 @@ The lite version of the specification makes the following modifications:
 - **C.7** Each line of the body _should_ be 72 characters or fewer.
 - **C.8** The header _should_ be followed by a non-empty body.
 - **C.9** If and only if a body is present, a blank line must separate it from the header.
+- **C.10** Projects _should_ not maintain a predefined list of subjects.
 - **C.11** Each change _should_ have exactly one author, whether human or agent.
