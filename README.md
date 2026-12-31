@@ -40,6 +40,10 @@ wget "$REPO/main/implementations/commitlint/commitlint.config.mjs"
 wget "$REPO/main/implementations/bash-change-checker/change-checker.sh"
 chmod +x change-checker.sh
 
+# Download and setup the bash subjects implementation
+wget "$REPO/main/implementations/bash-subject-counter/subject-counter.sh"
+chmod +x subject-counter.sh
+
 # Download the specification itself
 wget "$REPO/main/SPECIFICATION.md"
 ```
