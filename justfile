@@ -18,10 +18,12 @@ bump-version $NEW:
       echo "expected version in CalVer format" >&2
       exit 1
     fi
-    PATTERN="\`(UNRELEASED|$CALVER)\`"
+    VERSION="UNRELEASED|$CALVER"
+    PATTERN="\`($VERSION)\`"
     SED_ARGS=(-i)
     if ! sed --version >/dev/null 2>&1; then
       SED_ARGS=(-i '')
     fi
     rg --hidden -g '!.git' -g '!.jj' -l0 "$PATTERN" . |
       xargs -0 -r sed -E "${SED_ARGS[@]}" "s/$PATTERN/\`$NEW\`/g"
+    sed -E "${SED_ARGS[@]}" "s/(secondaryLabel=)($VERSION)&/\1$NEW\&/" README.md docs/badge.md

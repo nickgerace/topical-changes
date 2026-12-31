@@ -1,10 +1,10 @@
 # Topical Changes
 
+[![Topical Changes][badge]](SPECIFICATION.md)
+
+[badge]: https://forthebadge.com/api/badges/generate?primaryLabel=Topical+Changes&primaryBGColor=%23232136&primaryTextColor=%23e0def4&secondaryLabel=UNRELEASED&secondaryBGColor=%233e8fb0&secondaryTextColor=%23e0def4
+
 A [specification](SPECIFICATION.md) for describing changes for humans and agents.
-
-## Version
-
-`UNRELEASED`
 
 ## Introduction
 
@@ -42,3 +42,11 @@ chmod +x validate.sh
 # Download the specification itself
 wget "$REPO/main/SPECIFICATION.md"
 ```
+
+## Badge
+
+See the [badge document](docs/badge.md) for more information.
+
+## Version
+
+`UNRELEASED`
