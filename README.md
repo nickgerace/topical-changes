@@ -36,8 +36,3 @@ chmod +x validate.sh
 # Download the specification itself
 wget "$REPO/main/SPECIFICATION.md"
 ```
-
-## Specification Version
-
-The specification is currently a work-in-progress and is unreleased. Releases will likely follow the
-[CalVer](https://calver.org/) format.
